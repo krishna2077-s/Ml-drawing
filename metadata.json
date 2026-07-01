@@ -1,0 +1,6 @@
+{
+  "name": "Gesture Mouse Control",
+  "description": "Control a virtual cursor through hand gestures using the PC webcam and machine learning.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
